@@ -50,9 +50,12 @@ A page template is a predesigned resource that shows the structure for the compr
 
 For the design of the website, many themes were assessed and compared. After a thorough search, a group decision was made. The theme used for the website’s design was Astra and the Astra theme template used was “Car Garage/Car Repair”. The theme template provided a few of the page templates that corresponded with our custom post types. 
 
-**Design Theme:** https://wordpress.org/themes/astra/ 
+**Design Theme:** https://wordpress.org/themes/astra/
+ 
 **Rating:** 5 out of 5 Stars
+
 **Active Installations:** 1+ million
+
 **Astra Theme Template:** https://websitedemos.net/car-repair-02/ 
 
 ***
