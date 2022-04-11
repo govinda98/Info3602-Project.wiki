@@ -39,7 +39,7 @@ A page template is a predesigned resource that shows the structure for the compr
 * Contact
 * Blog 
 
-**Site Map **
+**Site Map**
 
 ![Sitemap](https://user-images.githubusercontent.com/60416383/162844391-8f2e90e1-3706-49e9-a70d-ea8d29389414.png)
 
