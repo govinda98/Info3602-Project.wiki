@@ -85,11 +85,11 @@ The default role assigned to persons that subscribe to the website is the Custom
 
 **Dynamic Menus and Breadcrumbs**
 
-The website contains dynamic menus and breadcrumbs on various pages and posts on the website which allows users to navigate seamlessly between the parent and child pages.
+The website contains dynamic menus and breadcrumbs on various pages and posts which allows users to navigate seamlessly between the parent and child pages.
 
 **Content Pagination**
 
-The website contains pagination on various posts on the website.
+The website contains pagination on various posts allowing users to navigate between the next and previous posts.
 
 # Hosting
 
