@@ -63,15 +63,19 @@ For the design of the website, many themes were assessed and compared. After a t
 # Functionality
 
 **Custom Post Types**
+
 Three custom post types were created, Services, Staff, and Testimonials. Relevant custom fields were also created for each of the custom post types. There is a custom relationship field established between Service posts and Staff posts. On an individual Service post, we can see related mechanics that have specialized in this specific service.   
 
 **Queries**
+
 Custom queries were created for each of the custom post types to display the content on their respective pages. The Services page contains all of the Service posts, the Staff page contains a list of all staff members, and the Testimonials page contains all of the Testimonial posts. Each Service post has a clickable icon that is relevant to the service name. After clicking the icon the contents of the post are displayed to the user. 
 
 **Live Search**
+
 This feature is only accessible via an individual Blog post where the sidebar is present. At the bottom of the sidebar, there is a search form that returns corresponding results underneath the search form in real-time. 
 
 **User Roles**
+
 The following user roles were created on the website:
 * Manager – Responsible for adding/removing staff members associated with The Car Clinic. (Staff Custom Post Type)
 * Customer – Responsible for creating testimonials/reviews. (Testimonial Custom Post Type)
@@ -80,9 +84,11 @@ The following user roles were created on the website:
 The default role assigned to persons that subscribe to the website is the Customer Role. Users can log in or register via the sidebar that is present on individual blog posts. 
 
 **Dynamic Menus and Breadcrumbs**
+
 The website contains dynamic menus and breadcrumbs on various pages and posts on the website which allows users to navigate seamlessly between the parent and child pages.
 
 **Content Pagination**
+
 The website contains pagination on various posts on the website.
 
 # Hosting
