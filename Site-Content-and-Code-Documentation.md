@@ -64,7 +64,7 @@ For the design of the website, many themes were assessed and compared. After a t
 
 **Custom Post Types**
 
-Three custom post types were created, Services, Staff, and Testimonials. Relevant custom fields were also created for each of the custom post types. There is a custom relationship field established between Service posts and Staff posts. On an individual Service post, we can see related mechanics that have specialized in this specific service.   
+Three custom post types were created, Services, Staff, and Testimonials. Relevant custom fields were also created for each of the custom post types. There is a custom relationship field established between Service posts and Staff posts. On an individual Service post, we can see related mechanics that have specialized in this specific service. These custom post types can be found in the mu-plugins folder.    
 
 **Queries**
 
